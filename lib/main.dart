@@ -27,7 +27,6 @@ class _MyAppState extends State<MyApp> {
     Colors.green,
   ];
 
-  final List<int> count = [0, 0, 0, 0];
 
   @override
   Widget build(BuildContext context) {
@@ -49,12 +48,12 @@ class _MyAppState extends State<MyApp> {
               itemBuilder: (context, index) {
                 final title = titles[index];
                 final color = colors[index];
-                final countN = count[index];
+
 
                 return CounterCard(
                   title,
-                  countN,
-                  color,
+                  color
+                  //countN,
                 );
               },
             ),
